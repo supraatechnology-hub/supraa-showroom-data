@@ -1,8 +1,9 @@
 name: Cleanup Old User Masks
 
 on:
-  schedule:
-    - cron: "0 2 * * 0"  # Every Sunday at 2am UTC
+  # PAUSED - uncomment the next 2 lines to restart the schedule
+  # schedule:
+    # - cron: "0 2 * * 0"  # Every Sunday at 2am UTC
   workflow_dispatch:
     inputs:
       retention_days:
